@@ -1,0 +1,5 @@
+.env
+env.list
+quadrant_data/
+venv/
+__pycache__/
